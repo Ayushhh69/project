@@ -1,0 +1,11 @@
+2026-06-08 11:51:22,652 - INFO - Job started at 2026-06-08T06:21:22.652732Z
+2026-06-08 11:51:22,652 - INFO - Loading config from config.yaml
+2026-06-08 11:51:22,746 - INFO - Config loaded and validated successfully: seed=42, window=5, version=v1
+2026-06-08 11:51:29,663 - INFO - Random seeds set for reproducibility (standard random + numpy)
+2026-06-08 11:51:29,663 - INFO - Loading dataset from data.csv
+2026-06-08 11:51:29,696 - INFO - Dataset loaded successfully with 10000 rows
+2026-06-08 11:51:29,696 - INFO - Computing rolling mean on close with window size 5
+2026-06-08 11:51:29,698 - INFO - Generating binary signals based on close price vs rolling mean
+2026-06-08 11:51:29,699 - INFO - Processing complete. Rows: 10000, Signal Rate: 0.5133, Latency: 7063 ms
+2026-06-08 11:51:29,700 - INFO - Writing success metrics to metrics.json
+2026-06-08 11:51:29,701 - INFO - Job ended successfully - Status: success
